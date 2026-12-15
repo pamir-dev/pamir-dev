@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 206 58" width="206" height="58" font-family="Segoe UI,Arial,sans-serif"><title>GitHub</title><style>
+ g:not([transform]){transform-box:fill-box;transform-origin:center}
+ @keyframes pop{0%,87%,100%{opacity:0;transform:scale(.2)}6%,79%{opacity:1;transform:scale(1)}}
+ @keyframes drop{0%,87%,100%{opacity:0;transform:translateY(-14px)}6%,79%{opacity:1;transform:none}}
+ @keyframes flip{0%,87%,100%{opacity:0;transform:scaleX(0)}6%,79%{opacity:1;transform:none}}
+ @media(prefers-reduced-motion:reduce){g{animation:none!important}}
+ </style><rect x="0" y="0" width="206" height="58" rx="16" fill="#130e21"/><g style="animation:pop 10s 0.00s infinite both"><rect x="20" y="24" width="10" height="10" rx="3" fill="#c197ff"/><text x="43" y="36" font-size="19" fill="#f7f3ff" font-weight="600">GitHub</text><text x="166" y="36" font-size="19" fill="#c197ff" font-weight="500">↗</text></g></svg>
