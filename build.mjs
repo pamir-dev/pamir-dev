@@ -4,7 +4,7 @@ const user='pamir-dev', icons=JSON.parse(fs.readFileSync('icons.json'))
 
 const logo=fs.readFileSync('pamir.png').toString('base64')
 async function get(path){
- const r=await fetch('https://api.github.com/'+path,{headers:{'User-Agent':'pamir-profile'}})
+ const r=await fetch('https://api.github.com/'+path,{headers:{'User-Agent':'pamir-profile',...(process.env.GITHUB_TOKEN?{Authorization:'Bearer '+process.env.GITHUB_TOKEN}:{})}})
  if(!r.ok)throw Error(path+' '+r.status)
  return r.json()
 }
